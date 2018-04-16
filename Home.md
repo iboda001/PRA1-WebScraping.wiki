@@ -1,0 +1,1 @@
+Esta práctica la ha desarrollado la alumna **Irati Boda Ezeiza** (_iboda001@uoc.edu_) del Máster en Ciencia de Datos de la Universitat Oberta de Catalunya. En el repositorio disponemos de los siguientes archivos: _**"WebScraping.py"**_ el código para la captura de datos realizada mediante el lenguaje de programación Python,  el dataset en formato CSV.
